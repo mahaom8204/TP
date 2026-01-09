@@ -1,7 +1,7 @@
-# Simple Python code with an error
-
 a = 10
-b = 0
+b = 1  # Changed from 0 to 1 to avoid division by zero
 
-result = a / b   # ❌ Error: Division by zero
+result = a / b
 print(result)
+
+# CodeSentinal: created for you by RuchirAdnaik.
